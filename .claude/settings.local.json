@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.assemblyai.com)",
+      "Bash(npm install *)",
+      "Bash(node --check server.js)"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Voice Agent Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 640px;
+        margin: 4rem auto;
+        padding: 0 1rem;
+        color: #111;
+      }
+      h1 { margin-bottom: 0.25rem; }
+      p { color: #555; }
+      button {
+        font-size: 1.1rem;
+        padding: 0.75rem 1.5rem;
+        border: 0;
+        border-radius: 8px;
+        background: #111;
+        color: white;
+        cursor: pointer;
+      }
+      button[disabled] { opacity: 0.5; cursor: not-allowed; }
+      #log {
+        margin-top: 2rem;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.9rem;
+        line-height: 1.5;
+      }
+      .user { color: #2563eb; }
+      .agent { color: #16a34a; }
+      .system { color: #888; font-style: italic; }
+    </style>
+  </head>
+  <body>
+    <h1>Voice Agent</h1>
+    <p>Click Start, allow microphone access, and start talking.</p>
+    <button id="toggle">Start</button>
+    <div id="log"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
