@@ -35,6 +35,6 @@ app.get("/api/voice-token", async (_req, res) => {
 
 app.use(express.static(path.join(__dirname, "public")));
 
-app.listen(PORT, () => {
-  console.log(`Voice agent server listening on :${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Voice agent server listening on 0.0.0.0:${PORT}`);
 });
